@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi 🏠
 
-<!--
-**FootBalleusee/FootBalleusee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a French developer working on PHP and learning Java 
 
-Here are some ideas to get you started:
+### Performance:
+- PHP
+- learn PowerNukkitx
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+### Stats 
+![Visitor Count](https://komarev.com/ghpvc/?username=fbf-43&color=red)
