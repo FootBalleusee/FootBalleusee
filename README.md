@@ -1,9 +1,8 @@
 ### Hi 🏠
 
-I'm a French developer working on PHP and learning Java 
 
 ### Performance:
-- PHP
+- Learn PHP (minecraft) 
 - learn PowerNukkitx
 
 <p>
